@@ -1,9 +1,9 @@
 {
   "plan": "Maximum",
-  "used_percent": 0,
-  "remaining_percent": 100,
+  "used_percent": 1,
+  "remaining_percent": 99,
   "reset_at": "2026-12-12T20:40:00+09:00",
   "reset_display": "12/12 20:40",
-  "updated_at": "2026-12-06T05:44:03.022394+09:00",
-  "updated_display": "12/06 05:44"
+  "updated_at": "2026-12-06T08:43:57.859247+09:00",
+  "updated_display": "12/06 08:43"
 }
