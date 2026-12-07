@@ -1,12 +1,41 @@
 #!/usr/bin/env python3
 """Muse の使用量を取得して usage.json を生成する。
-取得・解析に失敗した場合はファイルを更新しない（前回値を保持する）。"""
+取得・解析に失敗した場合はファイルを更新しない（前回値を保持する）。
+Grok Build の使用量も併せて取得し、grok キーに格納する。
+Grok の取得に失敗した場合は前回の grok 値を保持する（Muse 側は通常どおり更新）。"""
 import json, re, subprocess, sys
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 OUT = Path(__file__).parent / "usage.json"
 JST = timezone(timedelta(hours=9))
+GROK_AUTH = Path.home() / ".grok" / "auth.json"
+GROK_BILLING_URL = "https://cli-chat-proxy.grok.com/v1/billing?format=credits"
+
+def fetch_grok() -> dict | None:
+    """Grok Build（統合プール）の使用量を billing API から取得する。
+    ~/.grok/auth.json のキーで認証する。キーは標準出力・ファイルへ出さない。
+    失敗したら None を返す。"""
+    try:
+        auth = json.loads(GROK_AUTH.read_text())
+        entry = next(iter(auth.values()))
+        key = entry["key"]
+        r = subprocess.run(
+            ["curl", "-s", "--max-time", "30",
+             "-H", f"Authorization: Bearer {key}", GROK_BILLING_URL],
+            capture_output=True, text=True, timeout=40)
+        cfg = json.loads(r.stdout)["config"]
+        used = int(round(float(cfg["creditUsagePercent"])))
+        end = datetime.fromisoformat(cfg["billingPeriodEnd"]).astimezone(JST)
+        return {
+            "used_percent": used,
+            "remaining_percent": 100 - used,
+            "reset_at": end.isoformat(),
+            "reset_display": end.strftime("%m/%d %H:%M"),
+        }
+    except Exception as e:
+        print("grok fetch failed:", type(e).__name__, file=sys.stderr)
+        return None
 
 def main() -> int:
     r = subprocess.run(["subscription-status", "status"], capture_output=True, text=True, timeout=60)
@@ -33,6 +62,16 @@ def main() -> int:
         "updated_at": now.isoformat(),
         "updated_display": now.strftime("%m/%d %H:%M"),
     }
+    grok = fetch_grok()
+    if grok is None:
+        try:
+            prev = json.loads(OUT.read_text())
+            if isinstance(prev.get("grok"), dict):
+                grok = prev["grok"]
+        except Exception:
+            pass
+    if grok is not None:
+        data["grok"] = grok
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=2))
     print(json.dumps(data, ensure_ascii=False))
     return 0

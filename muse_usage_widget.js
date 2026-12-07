@@ -62,6 +62,25 @@ async function main() {
   reset.textColor = Color.white();
   reset.font = Font.systemFont(11);
 
+  // Grok Build（統合プール）の残り。古い usage.json には無いので存在チェック必須
+  if (data.grok && typeof data.grok.remaining_percent === "number") {
+    const gremain = data.grok.remaining_percent;
+    let gcolor = new Color("#7ee787"); // 緑
+    if (gremain < 10) gcolor = new Color("#ff6666"); // 赤
+    else if (gremain < 25) gcolor = new Color("#ffd166"); // 黄
+    w.addSpacer(6);
+    const gline = w.addText(small
+      ? "Grok 残り " + gremain + "%（〜" + data.grok.reset_display + "）"
+      : "Grok 残り " + gremain + "%（使用 " + data.grok.used_percent + "%）");
+    gline.textColor = gcolor;
+    gline.font = Font.systemFont(11);
+    if (!small) {
+      const greset = w.addText("Grok リセット: " + data.grok.reset_display);
+      greset.textColor = Color.white();
+      greset.font = Font.systemFont(11);
+    }
+  }
+
   const upd = w.addText("最終更新: " + data.updated_display);
   upd.textColor = new Color("#888888");
   upd.font = Font.systemFont(10);
