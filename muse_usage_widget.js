@@ -81,6 +81,48 @@ async function main() {
     }
   }
 
+  // ChatGPT（Codex）の残り。メインは週次枠、5時間枠はリセット行に併記
+  if (data.chatgpt && typeof data.chatgpt.remaining_percent === "number") {
+    const cremain = data.chatgpt.remaining_percent;
+    let ccolor = new Color("#7ee787"); // 緑
+    if (cremain < 10) ccolor = new Color("#ff6666"); // 赤
+    else if (cremain < 25) ccolor = new Color("#ffd166"); // 黄
+    w.addSpacer(6);
+    const cline = w.addText(small
+      ? "ChatGPT 残り " + cremain + "%（〜" + data.chatgpt.reset_display + "）"
+      : "ChatGPT 残り " + cremain + "%（使用 " + data.chatgpt.used_percent + "%）");
+    cline.textColor = ccolor;
+    cline.font = Font.systemFont(11);
+    if (!small) {
+      let ctxt = "ChatGPT リセット: " + data.chatgpt.reset_display;
+      if (data.chatgpt.session) ctxt += "（5h枠 残り" + data.chatgpt.session.remaining_percent + "%）";
+      const creset = w.addText(ctxt);
+      creset.textColor = Color.white();
+      creset.font = Font.systemFont(11);
+    }
+  }
+
+  // Claude の残り。メインは7日枠、5時間枠（セッション）はリセット行に併記
+  if (data.claude && typeof data.claude.remaining_percent === "number") {
+    const lremain = data.claude.remaining_percent;
+    let lcolor = new Color("#7ee787"); // 緑
+    if (lremain < 10) lcolor = new Color("#ff6666"); // 赤
+    else if (lremain < 25) lcolor = new Color("#ffd166"); // 黄
+    w.addSpacer(6);
+    const lline = w.addText(small
+      ? "Claude 残り " + lremain + "%（〜" + data.claude.reset_display + "）"
+      : "Claude 残り " + lremain + "%（使用 " + data.claude.used_percent + "%）");
+    lline.textColor = lcolor;
+    lline.font = Font.systemFont(11);
+    if (!small) {
+      let ltxt = "Claude リセット: " + data.claude.reset_display;
+      if (data.claude.session) ltxt += "（5h枠 残り" + data.claude.session.remaining_percent + "%）";
+      const lreset = w.addText(ltxt);
+      lreset.textColor = Color.white();
+      lreset.font = Font.systemFont(11);
+    }
+  }
+
   const upd = w.addText("最終更新: " + data.updated_display);
   upd.textColor = new Color("#888888");
   upd.font = Font.systemFont(10);
