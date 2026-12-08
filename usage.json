@@ -1,11 +1,11 @@
 {
   "plan": "Maximum",
-  "used_percent": 14,
-  "remaining_percent": 86,
+  "used_percent": 15,
+  "remaining_percent": 85,
   "reset_at": "2026-12-12T20:40:00+09:00",
   "reset_display": "12/12 20:40",
-  "updated_at": "2026-12-08T11:44:00.682753+09:00",
-  "updated_display": "12/08 11:44",
+  "updated_at": "2026-12-08T14:43:58.235695+09:00",
+  "updated_display": "12/08 14:43",
   "grok": {
     "used_percent": 93,
     "remaining_percent": 7,
@@ -20,8 +20,8 @@
     "session": {
       "used_percent": 2,
       "remaining_percent": 98,
-      "reset_at": "2026-12-08T11:54:03+09:00",
-      "reset_display": "12/08 11:54"
+      "reset_at": "2026-12-08T17:02:20+09:00",
+      "reset_display": "12/08 17:02"
     },
     "plan": "plus"
   },
