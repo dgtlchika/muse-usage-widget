@@ -1,11 +1,11 @@
 {
   "plan": "Maximum",
-  "used_percent": 16,
-  "remaining_percent": 84,
+  "used_percent": 17,
+  "remaining_percent": 83,
   "reset_at": "2026-12-12T20:40:00+09:00",
   "reset_display": "12/12 20:40",
-  "updated_at": "2026-12-08T17:43:58.957408+09:00",
-  "updated_display": "12/08 17:43",
+  "updated_at": "2026-12-08T20:43:58.140213+09:00",
+  "updated_display": "12/08 20:43",
   "grok": {
     "used_percent": 93,
     "remaining_percent": 7,
