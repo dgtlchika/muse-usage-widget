@@ -1,11 +1,11 @@
 {
   "plan": "Maximum",
-  "used_percent": 49,
-  "remaining_percent": 51,
+  "used_percent": 50,
+  "remaining_percent": 50,
   "reset_at": "2026-12-12T20:40:00+09:00",
   "reset_display": "12/12 20:40",
-  "updated_at": "2026-12-11T14:43:58.933184+09:00",
-  "updated_display": "12/11 14:43",
+  "updated_at": "2026-12-11T17:43:59.540510+09:00",
+  "updated_display": "12/11 17:43",
   "grok": {
     "used_percent": 93,
     "remaining_percent": 7,
@@ -13,15 +13,15 @@
     "reset_display": "12/11 13:25"
   },
   "chatgpt": {
-    "used_percent": 100,
-    "remaining_percent": 0,
-    "reset_at": "2026-12-11T16:10:15+09:00",
-    "reset_display": "12/11 16:10",
+    "used_percent": 7,
+    "remaining_percent": 93,
+    "reset_at": "2026-12-18T16:12:04+09:00",
+    "reset_display": "12/18 16:12",
     "session": {
-      "used_percent": 0,
-      "remaining_percent": 100,
-      "reset_at": "2026-12-11T19:44:02+09:00",
-      "reset_display": "12/11 19:44"
+      "used_percent": 44,
+      "remaining_percent": 56,
+      "reset_at": "2026-12-11T21:12:04+09:00",
+      "reset_display": "12/11 21:12"
     },
     "plan": "plus"
   },
