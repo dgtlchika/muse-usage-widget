@@ -1,27 +1,27 @@
 {
   "plan": "マキシマム",
-  "used_percent": 7,
-  "remaining_percent": 93,
+  "used_percent": 10,
+  "remaining_percent": 90,
   "reset_at": "2026-12-26T20:41:00+09:00",
   "reset_display": "12/26 20:41",
-  "updated_at": "2026-12-20T11:44:02.377050+09:00",
-  "updated_display": "12/20 11:44",
+  "updated_at": "2026-12-20T14:43:59.360594+09:00",
+  "updated_display": "12/20 14:43",
   "grok": {
-    "used_percent": 1,
-    "remaining_percent": 99,
+    "used_percent": 3,
+    "remaining_percent": 97,
     "reset_at": "2026-12-25T13:25:34.665000+09:00",
     "reset_display": "12/25 13:25"
   },
   "chatgpt": {
-    "used_percent": 16,
-    "remaining_percent": 84,
+    "used_percent": 32,
+    "remaining_percent": 68,
     "reset_at": "2026-12-27T06:57:33+09:00",
     "reset_display": "12/27 06:57",
     "session": {
       "used_percent": 100,
       "remaining_percent": 0,
-      "reset_at": "2026-12-20T11:57:33+09:00",
-      "reset_display": "12/20 11:57"
+      "reset_at": "2026-12-20T16:57:44+09:00",
+      "reset_display": "12/20 16:57"
     },
     "plan": "plus"
   },
