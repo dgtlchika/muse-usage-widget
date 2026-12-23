@@ -1,11 +1,11 @@
 {
   "plan": "マキシマム",
-  "used_percent": 77,
-  "remaining_percent": 23,
+  "used_percent": 80,
+  "remaining_percent": 20,
   "reset_at": "2026-12-26T20:41:00+09:00",
   "reset_display": "12/26 20:41",
-  "updated_at": "2026-12-24T02:43:57.615376+09:00",
-  "updated_display": "12/24 02:43",
+  "updated_at": "2026-12-24T05:43:59.961516+09:00",
+  "updated_display": "12/24 05:43",
   "grok": {
     "used_percent": 3,
     "remaining_percent": 97,
@@ -20,21 +20,21 @@
     "session": {
       "used_percent": 0,
       "remaining_percent": 100,
-      "reset_at": "2026-12-24T07:44:02+09:00",
-      "reset_display": "12/24 07:44"
+      "reset_at": "2026-12-24T10:44:07+09:00",
+      "reset_display": "12/24 10:44"
     },
     "plan": "plus"
   },
   "claude": {
-    "used_percent": 64,
-    "remaining_percent": 36,
+    "used_percent": 67,
+    "remaining_percent": 33,
     "reset_at": "2026-12-24T07:00:00+09:00",
     "reset_display": "12/24 07:00",
     "session": {
-      "used_percent": 77,
-      "remaining_percent": 23,
-      "reset_at": "2026-12-24T04:40:00+09:00",
-      "reset_display": "12/24 04:40"
+      "used_percent": 23,
+      "remaining_percent": 77,
+      "reset_at": "2026-12-24T09:40:00+09:00",
+      "reset_display": "12/24 09:40"
     },
     "plan": "pro"
   }
