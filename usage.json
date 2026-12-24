@@ -4,8 +4,8 @@
   "remaining_percent": 0,
   "reset_at": "2026-12-26T20:41:00+09:00",
   "reset_display": "12/26 20:41",
-  "updated_at": "2026-12-25T02:43:58.214522+09:00",
-  "updated_display": "12/25 02:43",
+  "updated_at": "2026-12-25T05:43:59.422652+09:00",
+  "updated_display": "12/25 05:43",
   "grok": {
     "used_percent": 3,
     "remaining_percent": 97,
@@ -20,21 +20,21 @@
     "session": {
       "used_percent": 0,
       "remaining_percent": 100,
-      "reset_at": "2026-12-25T07:44:01+09:00",
-      "reset_display": "12/25 07:44"
+      "reset_at": "2026-12-25T10:44:05+09:00",
+      "reset_display": "12/25 10:44"
     },
     "plan": "plus"
   },
   "claude": {
-    "used_percent": 30,
-    "remaining_percent": 70,
+    "used_percent": 34,
+    "remaining_percent": 66,
     "reset_at": "2026-12-31T07:00:00+09:00",
     "reset_display": "12/31 07:00",
     "session": {
-      "used_percent": 47,
-      "remaining_percent": 53,
-      "reset_at": "2026-12-25T05:40:00+09:00",
-      "reset_display": "12/25 05:40"
+      "used_percent": 6,
+      "remaining_percent": 94,
+      "reset_at": "2026-12-25T10:40:00+09:00",
+      "reset_display": "12/25 10:40"
     },
     "plan": "pro"
   }
