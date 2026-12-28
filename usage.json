@@ -1,11 +1,11 @@
 {
   "plan": "マキシマム",
-  "used_percent": 43,
-  "remaining_percent": 57,
+  "used_percent": 45,
+  "remaining_percent": 55,
   "reset_at": "2027-01-02T20:41:00+09:00",
   "reset_display": "01/02 20:41",
-  "updated_at": "2026-12-28T11:46:59.940089+09:00",
-  "updated_display": "12/28 11:46",
+  "updated_at": "2026-12-28T13:49:56.639749+09:00",
+  "updated_display": "12/28 13:49",
   "grok": {
     "used_percent": 25,
     "remaining_percent": 75,
