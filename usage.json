@@ -1,11 +1,11 @@
 {
   "plan": "マキシマム",
-  "used_percent": 79,
-  "remaining_percent": 21,
+  "used_percent": 82,
+  "remaining_percent": 18,
   "reset_at": "2027-01-02T20:41:00+09:00",
   "reset_display": "01/02 20:41",
-  "updated_at": "2026-12-30T16:13:31.801575+09:00",
-  "updated_display": "12/30 16:13",
+  "updated_at": "2026-12-30T18:12:25.189842+09:00",
+  "updated_display": "12/30 18:12",
   "grok": {
     "used_percent": 25,
     "remaining_percent": 75,
@@ -13,15 +13,15 @@
     "reset_display": "01/01 13:25"
   },
   "chatgpt": {
-    "used_percent": 16,
-    "remaining_percent": 84,
+    "used_percent": 31,
+    "remaining_percent": 69,
     "reset_at": "2027-01-06T11:45:37+09:00",
     "reset_display": "01/06 11:45",
     "session": {
       "used_percent": 100,
       "remaining_percent": 0,
-      "reset_at": "2026-12-30T16:45:37+09:00",
-      "reset_display": "12/30 16:45"
+      "reset_at": "2026-12-30T21:47:49+09:00",
+      "reset_display": "12/30 21:47"
     },
     "plan": "plus"
   },
