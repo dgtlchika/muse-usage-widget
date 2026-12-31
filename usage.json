@@ -4,8 +4,8 @@
   "remaining_percent": 2,
   "reset_at": "2027-01-02T20:41:00+09:00",
   "reset_display": "01/02 20:41",
-  "updated_at": "2026-12-31T21:14:53.031192+09:00",
-  "updated_display": "12/31 21:14",
+  "updated_at": "2026-12-31T22:01:38.823061+09:00",
+  "updated_display": "12/31 22:01",
   "grok": {
     "used_percent": 25,
     "remaining_percent": 75,
