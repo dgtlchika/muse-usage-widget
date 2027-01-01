@@ -4,8 +4,8 @@
   "remaining_percent": 0,
   "reset_at": "2027-01-02T20:41:00+09:00",
   "reset_display": "01/02 20:41",
-  "updated_at": "2027-01-02T03:34:46.528731+09:00",
-  "updated_display": "01/02 03:34",
+  "updated_at": "2027-01-02T05:02:49.462830+09:00",
+  "updated_display": "01/02 05:02",
   "grok": {
     "used_percent": 33,
     "remaining_percent": 67,
@@ -13,28 +13,28 @@
     "reset_display": "01/08 13:25"
   },
   "chatgpt": {
-    "used_percent": 47,
-    "remaining_percent": 53,
+    "used_percent": 51,
+    "remaining_percent": 49,
     "reset_at": "2027-01-08T10:18:50+09:00",
     "reset_display": "01/08 10:18",
     "session": {
-      "used_percent": 0,
-      "remaining_percent": 100,
-      "reset_at": "2027-01-02T08:34:48+09:00",
-      "reset_display": "01/02 08:34"
+      "used_percent": 22,
+      "remaining_percent": 78,
+      "reset_at": "2027-01-02T09:30:47+09:00",
+      "reset_display": "01/02 09:30"
     },
     "plan": "plus"
   },
   "claude": {
-    "used_percent": 68,
-    "remaining_percent": 32,
+    "used_percent": 75,
+    "remaining_percent": 25,
     "reset_at": "2027-01-07T07:00:00+09:00",
     "reset_display": "01/07 07:00",
     "session": {
-      "used_percent": 100,
-      "remaining_percent": 0,
-      "reset_at": "2027-01-02T04:00:00+09:00",
-      "reset_display": "01/02 04:00"
+      "used_percent": 85,
+      "remaining_percent": 15,
+      "reset_at": "2027-01-02T09:00:00+09:00",
+      "reset_display": "01/02 09:00"
     },
     "plan": "pro"
   }
